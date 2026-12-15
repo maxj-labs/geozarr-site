@@ -39,6 +39,7 @@ All content complete and ready for formal review. After the freeze only editoria
 - V1 document on the OGC template, with requirements classes, conformance classes and an abstract test suite
 - Fixes to the three conventions merged, with Semantic Versioning adopted from v1.0
 - JSON Schemas stable and validated
+- A decision on where the v1.0 schemas and specifications are published ([geozarr-spec#152](https://github.com/zarr-developers/geozarr-spec/issues/152)); the GitHub URLs stay unless the proposal is accepted before the convention freeze
 - At least 3 implementations documented for each convention
 - A decision on every open issue: resolved, or deferred to a later version
 
