@@ -1,10 +1,10 @@
 ---
-description: GeoZarr V1 release roadmap — text freeze on 18 December 2026, SWG vote from 12 to 26 January 2027, then OGC Architecture Board review and public comment.
+description: GeoZarr V1 release roadmap — text freeze for the conventions on 18 December 2026 and for the V1 document on 22 December, SWG vote from 12 to 26 January 2027, then OGC Architecture Board review and public comment.
 ---
 
 # V1 Roadmap
 
-GeoZarr V1 is an OGC candidate standard that cites the `proj`, `spatial` and `multiscales` conventions at their v1.0 releases. The SWG approved the first V1 roadmap in February 2026 and agreed the dates below at its [19 November 2026 meeting](/minutes/2026-11-19).
+GeoZarr V1 is an OGC candidate standard that cites the `proj`, `spatial` and `multiscales` conventions at their v1.0 releases. The SWG approved the first V1 roadmap in February 2026 and set the dates of the January vote at its [19 November 2026 meeting](/minutes/2026-11-19). The freeze dates below were updated on 15 December 2026.
 
 | Convention | Repo |
 |------------|------|
@@ -16,19 +16,23 @@ GeoZarr V1 is an OGC candidate standard that cites the `proj`, `spatial` and `mu
 
 | When | Milestone |
 |------|-----------|
-| 18 December 2026 | **Text freeze** for the V1 document and the three conventions |
-| 18 December – 7 January | Comment period on the SWG list, Agora and GitHub |
-| 7 January 2027 | SWG meeting: decide on comments raised during the freeze |
-| 7 – 12 January | Comments resolved; v1.0 releases of the conventions tagged |
+| 18 December 2026 | **Text freeze** for the `proj`, `spatial` and `multiscales` conventions |
+| 22 December 2026 | **Text freeze** for the V1 document |
+| 22 December – 5 January | Review period; substantive objections are raised on GitHub by 5 January |
+| 7 January 2027 | SWG meeting: decide on objections raised during the review period |
+| 8 January | v1.0 releases of the conventions tagged |
 | 12 – 26 January | **SWG vote** to release the candidate standard for OGC review |
-| From late January | OGC Architecture Board and Naming Authority review, then public comment (normally about 45 days) |
-| April 2027 (target) | SWG responds to comments, followed by the OGC Technical Committee vote |
+| February – March (estimate) | OGC Architecture Board and Naming Authority review, then a 30-day public comment period |
+| April (estimate) | SWG responds to comments and votes to release the document for adoption |
+| Summer 2027 at the earliest | 45-day OGC Technical Committee vote, then adoption |
+
+The dates through January are set by the SWG. The later dates depend on OGC review schedules and are estimates.
 
 ## Milestone 1: Text Freeze
 
-**Target:** 18 December 2026
+**Target:** 18 December 2026 for the conventions, 22 December 2026 for the V1 document
 
-All content complete and ready for formal review. After the freeze only editorial corrections are made. Other comments are collected during the comment period and decided at the 7 January meeting.
+All content complete and ready for formal review. After the freeze only editorial corrections are made. Substantive objections are raised by 5 January and decided at the 7 January meeting.
 
 **Exit Criteria:**
 
@@ -46,30 +50,31 @@ The SWG votes by email to release the candidate standard for review by the OGC A
 
 **Exit Criteria:**
 
-- Comments from the freeze period resolved
+- Objections from the review period resolved
 - v1.0 releases of `proj`, `spatial` and `multiscales` tagged, and cited by the V1 document
 - SWG vote passed
 
-OGC members who wish to vote need to opt in to the SWG on [Agora](https://agora.ogc.org/c/discover-swgs/geozarr-swg) and ask for voting status; a 30-day waiting period applies. See [Get Involved](/get-involved).
+OGC members who wish to vote need to opt in to the SWG on [Agora](https://agora.ogc.org/c/discover-swgs/geozarr-swg) and ask for voting status. A 30-day waiting period applies, so members who had not opted in by 13 December may not be eligible for this vote. See [Get Involved](/get-involved).
 
 ## Milestone 3: OGC Review and Public Comment
 
-**Target:** February – March 2027
+**Target:** February – March 2027 (estimate)
 
 OGC staff take the document to the Architecture Board and the Naming Authority, and it is released for public comment.
 
 **Exit Criteria:**
 
 - Architecture Board and Naming Authority review complete
-- Public comment period completed
+- 30-day public comment period completed
 
 ## Milestone 4: Adoption
 
-**Target:** April 2027
+**Target:** Summer 2027 at the earliest
 
 **Exit Criteria:**
 
 - Comments addressed by the SWG
+- SWG vote to release the document for adoption passed
 - OGC Technical Committee vote passed
 - Release artifacts published
 
