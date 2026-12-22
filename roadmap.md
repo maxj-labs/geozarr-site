@@ -4,7 +4,7 @@ description: GeoZarr V1 release roadmap — text freeze for the conventions on 1
 
 # V1 Roadmap
 
-GeoZarr V1 is an OGC candidate standard that cites the `proj`, `spatial` and `multiscales` conventions at their v1.0 releases. The SWG approved the first V1 roadmap in February 2026 and set the dates of the January vote at its [19 November 2026 meeting](/minutes/2026-11-19). The freeze dates below were updated on 15 December 2026. The V1 document was frozen for review on 22 December 2026 and can be read as the [Editor's draft](https://zarr-developers.github.io/geozarr-spec/documents/standard/geozarr.html).
+GeoZarr V1 is an OGC candidate standard that cites the `proj`, `spatial` and `multiscales` conventions at their v1.0 releases. The SWG approved the first V1 roadmap in February 2026 and set the dates of the January vote at its [19 November 2026 meeting](/minutes/2026-11-19). The freeze dates below were updated on 15 December 2026. The V1 document was frozen for review on 22 December 2026 and can be read as the [Editor's draft](https://zarr.dev/geozarr-spec/documents/standard/geozarr.html).
 
 | Convention | Repo |
 |------------|------|
