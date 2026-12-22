@@ -4,7 +4,7 @@ description: GeoZarr V1 release roadmap — text freeze for the conventions on 1
 
 # V1 Roadmap
 
-GeoZarr V1 is an OGC candidate standard that cites the `proj`, `spatial` and `multiscales` conventions at their v1.0 releases. The SWG approved the first V1 roadmap in February 2026 and set the dates of the January vote at its [19 November 2026 meeting](/minutes/2026-11-19). The freeze dates below were updated on 15 December 2026.
+GeoZarr V1 is an OGC candidate standard that cites the `proj`, `spatial` and `multiscales` conventions at their v1.0 releases. The SWG approved the first V1 roadmap in February 2026 and set the dates of the January vote at its [19 November 2026 meeting](/minutes/2026-11-19). The freeze dates below were updated on 15 December 2026. The V1 document was frozen for review on 22 December 2026 and can be read as the [Editor's draft](https://zarr-developers.github.io/geozarr-spec/documents/standard/geozarr.html).
 
 | Convention | Repo |
 |------------|------|
@@ -18,7 +18,7 @@ GeoZarr V1 is an OGC candidate standard that cites the `proj`, `spatial` and `mu
 |------|-----------|
 | 18 December 2026 | **Text freeze** for the `proj`, `spatial` and `multiscales` conventions |
 | 22 December 2026 | **Text freeze** for the V1 document |
-| 22 December – 5 January | Review period; substantive objections are raised on GitHub by 5 January |
+| 22 December – 12 January | Review period; comments are welcome on GitHub until the vote opens, and substantive objections are raised by 5 January |
 | 7 January 2027 | SWG meeting: decide on objections raised during the review period |
 | 8 January | v1.0 releases of the conventions tagged |
 | 12 – 26 January | **SWG vote** to release the candidate standard for OGC review |
@@ -32,14 +32,14 @@ The dates through January are set by the SWG. The later dates depend on OGC revi
 
 **Target:** 18 December 2026 for the conventions, 22 December 2026 for the V1 document
 
-All content complete and ready for formal review. After the freeze only editorial corrections are made. Substantive objections are raised by 5 January and decided at the 7 January meeting.
+All content complete and ready for formal review. After the freeze only editorial corrections are made. Comments are welcome until the vote opens on 12 January. Substantive objections are raised by 5 January and decided at the 7 January meeting.
 
 **Exit Criteria:**
 
 - V1 document on the OGC template, with requirements classes, conformance classes and an abstract test suite
 - Fixes to the three conventions merged, with Semantic Versioning adopted from v1.0
 - JSON Schemas stable and validated
-- A decision on where the v1.0 schemas and specifications are published ([geozarr-spec#152](https://github.com/zarr-developers/geozarr-spec/issues/152)); the GitHub URLs stay unless the proposal is accepted before the convention freeze
+- A decision on where the v1.0 schemas and specifications are published ([geozarr-spec#152](https://github.com/zarr-developers/geozarr-spec/issues/152)): decided on 17 December, at `https://zarr-conventions.github.io/<name>/v1.0/` from the v1.0 releases
 - At least 3 implementations documented for each convention
 - A decision on every open issue: resolved, or deferred to a later version
 
