@@ -18,8 +18,9 @@ GeoZarr V1 is an OGC candidate standard that cites the `proj`, `spatial` and `mu
 |------|-----------|
 | 18 December 2026 | **Text freeze** for the `proj`, `spatial` and `multiscales` conventions |
 | 22 December 2026 | **Text freeze** for the V1 document |
-| 22 December – 12 January | Review period; comments are welcome on GitHub until the vote opens, and substantive objections are raised by 5 January |
+| 22 December – 5 January | Review period; comments and substantive objections are raised on GitHub by 5 January |
 | 7 January 2027 | SWG meeting: decide on objections raised during the review period |
+| 7 – 12 January | Changes agreed at the meeting are made |
 | 8 January | v1.0 releases of the conventions tagged |
 | 12 – 26 January | **SWG vote** to release the candidate standard for OGC review |
 | February – March (estimate) | OGC Architecture Board and Naming Authority review, then a 30-day public comment period |
@@ -32,7 +33,7 @@ The dates through January are set by the SWG. The later dates depend on OGC revi
 
 **Target:** 18 December 2026 for the conventions, 22 December 2026 for the V1 document
 
-All content complete and ready for formal review. After the freeze only editorial corrections are made. Comments are welcome until the vote opens on 12 January. Substantive objections are raised by 5 January and decided at the 7 January meeting.
+All content complete and ready for formal review. After the freeze only editorial corrections are made. Comments and substantive objections are raised by 5 January and decided at the 7 January meeting. The changes agreed there are made between 7 and 12 January, before the vote opens.
 
 **Exit Criteria:**
 
